@@ -7,5 +7,5 @@ The procedure is as follows:
 - Use the ``authy-export`` tool found here : https://github.com/alexzorin/authy to generate an otpauth URI list file.
 - Import the file in Authenticator Pro using the URI list import option.
 
-Because of the way Authy generates codes, you are not able to delete your Authy account as this invalidates the secrets.
+If you use proprietary 7 digit codes for sites such as Twitch, you are not able to delete your Authy account as this invalidates the secrets. Regular 6 digit TOTP codes are not affected.
 
