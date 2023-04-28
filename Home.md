@@ -22,6 +22,14 @@ Welcome to the Authenticator Pro wiki!
 
 No, and probably not. Publishing an app on the App Store requires that you pay an annual $99 fee. Furthermore, you must own Apple hardware to develop an app in the first place.
 
+➡️ **How do I restore a backup?**
+
+Use the 3rd option in the "Add" menu (+ icon) and select your backup file.
+
+➡️ **Can you add sync to Google Drive, OneDrive, etc.**
+
+No. Syncing to cloud services would require the internet permission and heavy intrusive SDKs to support them. Also, they have a habit of changing the APIs often, which just requires more work.
+
 ➡️ **Will you implement [feature]?**
 
 Maybe. Create an issue and fill out the "Feature request" template.
@@ -29,10 +37,6 @@ Maybe. Create an issue and fill out the "Feature request" template.
 ➡️ **Can you add an icon?**
 
 Yes. Create a request in a GitHub issue, or [do it yourself](https://github.com/jamie-mh/AuthenticatorPro/blob/master/CONTRIBUTING.md#icons) if you'd like.
-
-➡️ **Can you add sync to Google Drive, OneDrive, etc.**
-
-No. Syncing to cloud services would require the internet permission and heavy intrusive SDKs to support them. Also, they have a habit of changing the APIs often, which just requires more work.
 
 ➡️ **I've entered the code, and it's not working, what should I do?**
 
