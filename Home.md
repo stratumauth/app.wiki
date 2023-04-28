@@ -83,4 +83,4 @@ See above
 
 ➡️ **I lost my phone, can you disable two-factor authentication on my account(s)?**
 
-No, Authenticator Pro generates codes offline, I have no access to your accounts. Contact the support of the service you are using.
+No, Authenticator Pro generates codes offline, I have no access to your accounts. See above.
