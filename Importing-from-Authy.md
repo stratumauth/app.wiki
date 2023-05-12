@@ -1,11 +1,19 @@
-Authenticator Pro can generate the 7 digit codes used by Authy. Unfortunately, there is no way to export the secrets directly from the Authy app as it's locked down and proprietary.
+Authenticator Pro can generate the 7-digit codes used by Authy. Unfortunately, there is no way to export the secrets directly from the Authy app, as it's locked down and proprietary.
+
+## Option 1:
+
+**Disable 2FA on your accounts and import them one by one into Authenticator Pro.** Authy does not let you access your 2FA secrets.
+This will take some time, but unlike Authy, Authenticator Pro gives you control over your data and allows exporting to interopible formats.
+
+## Option 2:
 
 *This guide may require some advanced technical knowledge*
 
 The procedure is as follows:
 
-- Use the ``authy-export`` tool found here : https://github.com/alexzorin/authy to generate an otpauth URI list file.
-- Import the file in Authenticator Pro using the URI list import option.
+- Use the ``authy-export`` tool found here : https://github.com/alexzorin/authy to generate an otpauth URI list file
+- Import the file in Authenticator Pro using the URI list import option
+- Alternatively, create a QR code using for each otpauth URI
 
-If you use proprietary 7 digit codes for sites such as Twitch, you are not able to delete your Authy account as this invalidates the secrets. Regular 6 digit TOTP codes are not affected.
+If you use proprietary 7-digit codes for sites such as Twitch, you are not able to delete your Authy account as this invalidates the secrets. Regular 6 digit TOTP codes are not affected.
 
