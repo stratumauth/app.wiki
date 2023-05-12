@@ -1,6 +1,6 @@
 Authenticator Pro supports 8 digit codes and as such Blizzard Authenticator accounts are supported. However, Blizzard uses a proprietary algorithm for their account setup, so the accounts must be converted to standard TOTP.
 
-#### Method 1
+#### Method 1 (advanced)
 
 *This guide expects that you are familiar with the Python pip package system*
 
