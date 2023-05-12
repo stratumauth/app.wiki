@@ -1,11 +1,11 @@
 Authenticator Pro can generate the 7-digit codes used by Authy. Unfortunately, there is no way to export the secrets directly from the Authy app, as it's locked down and proprietary.
 
-## Option 1:
+## Option 1
 
 **Disable 2FA on your accounts and import them one by one into Authenticator Pro.** Authy does not let you access your 2FA secrets.
 This will take some time, but unlike Authy, Authenticator Pro gives you control over your data and allows exporting to interopible formats.
 
-## Option 2 (advanced):
+## Option 2 (advanced)
 
 The procedure is as follows:
 
