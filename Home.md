@@ -17,3 +17,5 @@ Welcome to the Authenticator Pro wiki!
 [Steam](https://github.com/jamie-mh/AuthenticatorPro/wiki/Importing-from-Steam)
 
 [Authy](https://github.com/jamie-mh/AuthenticatorPro/wiki/Importing-from-Authy)
+
+[Microsoft Authenticator](https://github.com/jamie-mh/AuthenticatorPro/wiki/Importing-from-Microsoft-Authenticator)
