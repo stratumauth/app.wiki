@@ -19,6 +19,14 @@ Here are a couple of methods for getting the code scanned:
 
 The more information dense a QR code is, the harder it is to read. For best results try importing in batches of 3-4 at a time.
 
-## Transfer accounts menu
+## Transfer steps
 
-![Transfer from Google Authenticator](https://raw.githubusercontent.com/jamie-mh/AuthenticatorPro/master/doc/google_authenticator_transfer.png)
+1. Select the "Transfer Accounts" option in the menu
+2. Tap "Export Accounts"
+3. Select the accounts you want to transfer
+4. Scan the QR code in Authenticator Pro using the steps above
+
+![Screenshot_20230513_101303](https://github.com/jamie-mh/AuthenticatorPro/assets/7887162/8c1e75ef-2cee-417c-8071-f709ad787dcd)
+![Screenshot_20230513_101242](https://github.com/jamie-mh/AuthenticatorPro/assets/7887162/3aa4eb9e-311e-4e51-8584-5beb875014a1)
+![Screenshot_20230513_101316](https://github.com/jamie-mh/AuthenticatorPro/assets/7887162/9dd11b18-a2d5-4f2d-aa82-6a39a9ed738d)
+![Screenshot_20230513_101325](https://github.com/jamie-mh/AuthenticatorPro/assets/7887162/bfb17953-211f-49a5-850e-0cd527657fd1)
