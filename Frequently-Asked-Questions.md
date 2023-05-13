@@ -54,6 +54,10 @@ The blue cloud icon means that the Wear OS app cannot connect to the phone app. 
 - An F-Droid release is used. These versions are delivered without proprietary components such as Wear OS sync, use a Google Play version instead.
 - The app is installed from an APK. Install both versions of the app from Google Play to ensure compatibility.
 
+### Why does it say HOTP not supported on the Wear OS app?
+
+HOTP relies on a counter being in sync between the phone and the watch. Currently, the data transfer is one-directional, HOTP would need to report the current counter to the phone reliably. This is not feasible since the Wear OS app does not require a persistent connection to the phone.
+
 ### I cannot access my accounts because I cleared the data on my phone without creating a backup. Can you help me?
 
 No, Authenticator Pro generates codes offline, I have no access to your accounts. Use a recovery code to gain access. If you don't have one, you must contact the support of the service you are using.
