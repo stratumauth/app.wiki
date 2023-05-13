@@ -1,4 +1,4 @@
-Authenticator Pro can generate the 5 character codes used by Steam. However, is does not support confirming trades.
+Authenticator Pro can generate the 5 character codes used by Steam. However, it does not support confirming trades.
 
 ## Option 1 (advanced)
 
