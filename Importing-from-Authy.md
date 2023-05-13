@@ -15,7 +15,7 @@ The procedure is as follows:
 
 If you use proprietary 7-digit codes for sites such as Twitch, you are not able to delete your Authy account as this invalidates the secrets. Regular 6 digit TOTP codes are not affected.
 
-## Option 3  (advanced):
+## Option 3  (advanced)
 
 GitHub gist on how to export secrets to otpauth URIs or Bitwarden backup format:
 
