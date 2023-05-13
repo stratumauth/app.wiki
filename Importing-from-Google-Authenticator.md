@@ -26,7 +26,8 @@ The more information dense a QR code is, the harder it is to read. For best resu
 3. Select the accounts you want to transfer
 4. Scan the QR code in Authenticator Pro using the steps above
 
-![Screenshot_20230513_101303](https://github.com/jamie-mh/AuthenticatorPro/assets/7887162/8c1e75ef-2cee-417c-8071-f709ad787dcd)
-![Screenshot_20230513_101242](https://github.com/jamie-mh/AuthenticatorPro/assets/7887162/3aa4eb9e-311e-4e51-8584-5beb875014a1)
-![Screenshot_20230513_101316](https://github.com/jamie-mh/AuthenticatorPro/assets/7887162/9dd11b18-a2d5-4f2d-aa82-6a39a9ed738d)
-![Screenshot_20230513_101325](https://github.com/jamie-mh/AuthenticatorPro/assets/7887162/bfb17953-211f-49a5-850e-0cd527657fd1)
+![Screenshot_20230513_101242](https://github.com/jamie-mh/AuthenticatorPro/assets/7887162/8083cb21-2c85-4d9e-96f3-a7a986a85303)
+![Screenshot_20230513_101303](https://github.com/jamie-mh/AuthenticatorPro/assets/7887162/eda67008-7954-4ce3-a9e7-9967463f6ce6)
+
+![Screenshot_20230513_101316](https://github.com/jamie-mh/AuthenticatorPro/assets/7887162/c2c4c29e-7a62-480d-86c4-703d8e1310eb)
+![Screenshot_20230513_101325](https://github.com/jamie-mh/AuthenticatorPro/assets/7887162/3f14fd08-6877-45ab-bc92-31b977715f38)
