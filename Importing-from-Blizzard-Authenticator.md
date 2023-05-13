@@ -15,21 +15,21 @@ The procedure is as follows:
 
 2. Double-click on the "WinAuth.exe" file to run it.
 
-3. Click on "Add" ---> "Battle.Net" ---> "Create Authenticator". This will generate a serial number and an authenticator (a.k.a. Login) code. You'll need those for step # 6. Check the "Allow copy?" check box so you'll be able to copy those 2 codes to the clipboard.
+3. Click on "Add" → "Battle.Net" → "Create Authenticator". This will generate a serial number and an authenticator (a.k.a. Login) code. You'll need those for step #6. Check the "Allow copy?" check box so you'll be able to copy those 2 codes to the clipboard.
 
 4. Go to www.blizzard.com and log in to your account.
 
-5. Go to "Account Settings" ---> "Security" and then click on "SET UP AN AUTHENTICATOR" ---> "Set up a mobile authenticator".
+5. Go to "Account Settings" → "Security" and then click on "SET UP AN AUTHENTICATOR" → "Set up a mobile authenticator".
 
 6. Enter the verification code sent to your Email/SMS to get through the security check.
 
-7. Enter the serial number and authenticator code from step # 2 into the "ENTER AUTHENTICATOR INFORMATION" window and then click on "Add Authenticator" ---> "Back to security".
+7. Enter the serial number and authenticator code from step # 2 into the "ENTER AUTHENTICATOR INFORMATION" window and then click on "Add Authenticator" → "Back to security".
 
-8. In the "WinAuth" window, click on "OK" ---> "Cancel" ---> "Cogwheel" ---> "Export..." ---> "Browse..." (DO NOT CHECK ANY OF THE 2 "Protect" CHECK BOXES!) ---> "Save" ---> "OK".
+8. In the "WinAuth" window, click on "OK" → "Cancel" → "Cogwheel" → "Export..." → "Browse..." (DO NOT CHECK ANY OF THE 2 "Protect" CHECK BOXES!) → "Save" → "OK".
 
-9. Open the "winauth-current year-current month-current day.txt" file you just created and copy its content (a single line of text) to the clipboard.
+9. Open the "winauth-[current year]-[current month]-[current day].txt" file you just created and copy its content (a single line of text) to the clipboard.
 
-10. Go to https://www.qr-code-generator.com/ (or equivalent) and paste the line of text you just copied in step # 9 where it says "Enter your website, text or drop a file here". A QR code will be generated automatically.
+10. Go to https://www.qr-code-generator.com/ (or equivalent) and paste the line of text you just copied in step #9 where it says "Enter your website, text or drop a file here". A QR code will be generated automatically.
 
 11. Scan the QR code with the "Authenticator Pro" app and you're good to go!
 
