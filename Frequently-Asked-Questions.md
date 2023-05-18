@@ -43,7 +43,7 @@ Probably. Authenticator Pro supports TOTP, HOTP, mOTP and Steam which covers mos
 
 ### How do I download the Wear OS companion app?
 
-Open Google Play on your watch and click Apps on Your Phone. You should see Authenticator Pro in the list and you can download it.
+Open the Google Play store page on your phone, you can install the app from the "Available on more devices" section.
 
 ### Why does the Wear OS app say "No Authenticators" with a blue cloud icon?
 
