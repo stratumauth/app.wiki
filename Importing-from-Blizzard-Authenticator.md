@@ -29,7 +29,7 @@ The procedure is as follows:
 
 9. Open the "winauth-[current year]-[current month]-[current day].txt" file you just created and copy its content (a single line of text) to the clipboard.
 
-10. Go to https://www.qr-code-generator.com/ (or equivalent) and paste the line of text you just copied in step #9 where it says "Enter your website, text or drop a file here". A QR code will be generated automatically.
+10. Go to the [QR code generator](https://authenticatorpro.jmh.me/tools) and paste the line of text you just copied in step #9 where it says "Enter your website, text or drop a file here". A QR code will be generated automatically.
 
 11. Scan the QR code with the "Authenticator Pro" app and you're good to go!
 
