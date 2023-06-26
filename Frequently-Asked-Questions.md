@@ -64,7 +64,7 @@ No, Authenticator Pro generates codes offline, I have no access to your accounts
 
 ### I cannot remember the password for my backup. Can you help me?
 
-See above
+See above. The data is encrypted and cannot be accessed without the password, there is no way around this.
 
 ### I cannot remember the password for the app. Can you help me?
 
