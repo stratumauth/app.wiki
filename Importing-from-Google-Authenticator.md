@@ -7,13 +7,7 @@ The procedure is as follows:
 - Follow the instructions and you will be presented with a QR code containing your account data.
 - You can scan this code with Authenticator Pro and your accounts will be transferred.
 
-## Tips for scanning the code
-
-Google Authenticator blocks screenshots so you cannot copy the code and scan it on the same device directly.
-Here are a couple of methods for getting the code scanned:
-
-- Use another device (B) to take a picture of the code on the screen of device A. Scan the picture you just took from the screen of device B with Authenticator Pro on device A.
-- Bypass the screenshot block, here is a guide that may help: [How to take a screenshot in Android when an app doesn't want you to](https://www.androidpolice.com/2020/05/11/how-to-take-a-screenshot-in-android-when-an-app-doesnt-want-you-to/)
+You can take a screenshot of the QR code on your device and import in Authenticator Pro from the "Add" menu ("Scan a QR code" → "Scan from gallery")
 
 ## Import not working / code not scanning?
 
