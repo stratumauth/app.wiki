@@ -9,6 +9,8 @@ The procedure is as follows:
 
 You can take a screenshot of the QR code on your device and import in Stratum from the "Add" menu ("Scan a QR code" → "Scan from gallery")
 
+**You must first disable the "Privacy Screen" setting if you have it enabled.**
+
 ## Import not working / code not scanning?
 
 The more information dense a QR code is, the harder it is to read. For best results try importing in batches of 3-4 at a time.
