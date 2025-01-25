@@ -6,13 +6,17 @@ No, and probably not. Publishing an app on the App Store requires that you pay a
 
 Use the 3rd option in the "Add" menu (+ icon) and select your backup file.
 
+### How do I restore an Authenticator Pro backup?
+
+Authenticator Pro backups are the same as Stratum backups and can be restored using "Restore a backup". See above.
+
 ### Can you add sync to Google Drive, OneDrive, etc.
 
 No. Syncing to cloud services would require the internet permission and heavy intrusive SDKs to support them. Also, they have a habit of changing the APIs often, which just requires more work.
 
-### Will you implement [feature]?
+### The QR code is not scanning, what can I do?
 
-Maybe. Create an issue and fill out the "Feature request" template.
+Despite my best efforts, some QR codes may not scan on some devices. You can use another scanner (default camera app for instance) and open the link in Stratum. The QR code will be added automatically.
 
 ### Can you add an icon?
 
@@ -38,7 +42,7 @@ It depends on if the app supports exporting your data to a file. For instance, M
 
 ### Does Stratum support [service]?
 
-Probably. Stratum supports TOTP, HOTP, mOTP and Steam which covers most of the services.
+Probably. Stratum supports TOTP, HOTP, mOTP, Steam and Yandex which covers most of the services.
 
 ### How do I download the Wear OS companion app?
 
@@ -51,7 +55,6 @@ The blue cloud icon means that the Wear OS app cannot connect to the phone app. 
 - The Bluetooth connection is temporarily offline. Open Google's Wear OS app on your phone to view the state of the connection.
 - There is a version difference between both apps. Open Google Play on both devices and check for updates.
 - An F-Droid release is used. These versions are delivered without proprietary components such as Wear OS sync, use a Google Play version instead.
-- The app is installed from an APK. Install both versions of the app from Google Play to ensure compatibility.
 
 ### Why does it say HOTP not supported on the Wear OS app?
 
