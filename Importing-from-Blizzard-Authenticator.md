@@ -40,7 +40,7 @@ Visit the [Battle.net account security](https://account.battle.net/security) pag
 ### Step 3: generating an otpauth URI
 
 1) Run the script using `python bnet_auth_tool.py` or using the binary depending on the chosen installation method.
-2) Select Option 2 `2. Retrieve existing device secret`
+2) Select Option 2 `Retrieve existing device secret`
 3) Follow the on-screen instructions to retrieve the session token
 4) When prompted, enter the Serial and Restore Code obtained in the previous step
 
