@@ -13,7 +13,7 @@ The procedure is as follows:
 - Import the file in Stratum using the URI list import option
 - Alternatively, create a QR code using for each otpauth URI using the [QR code generator](https://stratumauth.com/tools)
 
-If you use proprietary 7-digit codes for sites such as Twitch, you are not able to delete your Authy account as this invalidates the secrets. Regular 6 digit TOTP codes are not affected.
+If you use proprietary 7-digit codes, you are not able to delete your Authy account as this invalidates the secrets. Regular 6 digit TOTP codes are not affected.
 
 ## Option 3  (advanced)
 
