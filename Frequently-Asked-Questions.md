@@ -14,6 +14,8 @@ Authenticator Pro backups are the same as Stratum backups and can be restored us
 
 No. Syncing to cloud services would require the internet permission and heavy intrusive SDKs to support them. Also, they have a habit of changing the APIs often, which just requires more work.
 
+You can back up to a WebDAV compatible server using DAVx5 as described in the [wiki](https://github.com/stratumauth/app/wiki/Back-up-to-WebDav-(DAVx5)).
+
 ### The QR code is not scanning, what can I do?
 
 Despite my best efforts, some QR codes may not scan on some devices. You can use another scanner (default camera app for instance) and open the link in Stratum. The QR code will be added automatically.
