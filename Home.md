@@ -8,7 +8,7 @@ Welcome to the Stratum wiki!
 
 [Backup File Format](https://github.com/stratumauth/app/blob/master/doc/BACKUP_FORMAT.md)
 
-[Back up to WebDAV](https://github.com/stratumauth/app/wiki/Back-up-to-WebDav-(DAVx5))
+[Back up to WebDAV](https://github.com/stratumauth/app/wiki/Back-up-to-WebDAV)
 
 ### Importing from other apps
 
