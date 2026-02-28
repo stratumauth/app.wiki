@@ -14,11 +14,9 @@ DAVx5 can be downloaded using any of the official channels (Google Play, F-Droid
 
 Open DAVx5 and open the menu, go to the "WebDAV mounts" page.
 
-<img width="360" height="800" alt="DAVx5 Home screen" src="https://github.com/user-attachments/assets/1bfc16fc-5b8e-41df-a3e7-b507758c9f7f" />
-
-<img width="360" height="800" alt="DAVx5 WebDAV mounts" src="https://github.com/user-attachments/assets/26d5759a-e335-4622-89d5-0dd1f275d6f9" />
-
-<img width="360" height="800" alt="Creating a WebDAV mount" src="https://github.com/user-attachments/assets/8de6e4af-1fa6-479b-a3e0-63800de42cef" />
+![DAVx5 Home screen](https://github.com/user-attachments/assets/4919d68e-ec6d-468a-8fdc-2ca2f85db576)
+![DAVx5 WebDAV mounts](https://github.com/user-attachments/assets/42a55b11-9857-41b2-8c67-d5f08508d3ac)
+![Creating a WebDAV mount](https://github.com/user-attachments/assets/0dbb398e-0364-48bd-befa-9bb54dade8ab)
 
 Step up the mount using your WebDAV server information and credentials.
 
@@ -26,20 +24,16 @@ Step up the mount using your WebDAV server information and credentials.
 
 In Stratum, open the settings and select "Auto Backup". Select a backup location and in the file menu, there will a WebDAV mount entry. Select the desired folder, choose "Use This Folder", and allow permission to access files.
 
-<img width="360" height="800" alt="Stratum Auto Backup" src="https://github.com/user-attachments/assets/9f8b1ed3-4876-4f1b-9281-9c96c7c366f4" />
-
-<img width="360" height="800" alt="WebDAV mount location" src="https://github.com/user-attachments/assets/61e41fc0-44fc-4bfb-b5f8-af36eaf0ad10" />
-
-<img width="360" height="800" alt="Allow access to WebDAV mount" src="https://github.com/user-attachments/assets/58067657-497a-463f-a115-eaca7844a219" />
+![Stratum Auto Backup](https://github.com/user-attachments/assets/0a3be9e9-471d-46a4-86f2-8b6249582b9c)
+![WebDAV mount location](https://github.com/user-attachments/assets/6b4f4384-c163-4bd4-9317-06f64efaf704)
+![Allow access to WebDAV mount](https://github.com/user-attachments/assets/6b4f4384-c163-4bd4-9317-06f64efaf704)
 
 ### Step 3: Perform auto backups
 
 Enable auto backups with the location and password of your choice. Stratum will automatically write backup files when important changes are made. DAVx5 will be notified of a new file, and will synchronise it with your WebDAV server.
 
-<img width="360" height="800" alt="Auto backups configured" src="https://github.com/user-attachments/assets/520e031a-008a-4e12-8624-87f86f54fb9f" />
-
-<img width="360" height="800" alt="Backup created on WebDAV server" src="https://github.com/user-attachments/assets/1866f674-bae5-4d0d-85ac-e123e32384e4" />
-
+![Auto backups configured](https://github.com/user-attachments/assets/9063b18a-b2ee-44d6-8081-b4eb0d560f96)
+![Backup created on WebDAV server](https://github.com/user-attachments/assets/aa2297dd-13e4-4483-b388-61f485e68bd9)
 
 
 
