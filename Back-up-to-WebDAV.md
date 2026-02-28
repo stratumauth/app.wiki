@@ -26,7 +26,7 @@ In Stratum, open the settings and select "Auto Backup". Select a backup location
 
 ![Stratum Auto Backup](https://github.com/user-attachments/assets/0a3be9e9-471d-46a4-86f2-8b6249582b9c)
 ![WebDAV mount location](https://github.com/user-attachments/assets/6b4f4384-c163-4bd4-9317-06f64efaf704)
-![Allow access to WebDAV mount](https://github.com/user-attachments/assets/6b4f4384-c163-4bd4-9317-06f64efaf704)
+![Allow access to WebDAV mount](https://github.com/user-attachments/assets/754f12fa-6bac-4386-9245-2a24d227f3a7)
 
 ### Step 3: Perform auto backups
 
